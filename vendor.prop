@@ -16,6 +16,7 @@ ro.config.vc_call_vol_steps=7
 vendor.audio_hal.aidl.enable=true
 
 # Battery
+vendor.battery.defender.adv_defend.enable=1
 vendor.battery.defender.dwell_v1p5.enable=1
 vendor.battery_mitigation.aidl.enable=true
 
@@ -83,7 +84,6 @@ persist.vendor.gps.hal.service.name=vendor
 ro.vendor.gps.pps.enabled=true
 
 # Graphics
-debug.renderengine.graphite_preview_optin=true
 graphics.gpu.profiler.support=true
 graphics.gpu.profiler.support.gpu_counters.groups=true
 graphics.gpu.profiler.support.gpu_counters.period=true
@@ -138,11 +138,13 @@ debug.sf.earlyGl.sf.duration=16600000
 debug.sf.enable_gl_backpressure=1
 debug.sf.enable_sdr_dimming=1
 debug.sf.frame_rate_multiple_threshold=120
+debug.sf.hdcp_negotiation=1
 debug.sf.late.app.duration=16600000
 debug.sf.late.sf.duration=10500000
 debug.sf.treat_170m_as_sRGB=1
 debug.sf.use_phase_offsets_as_durations=1
 persist.sys.sf.native_mode=2
+ro.surface_flinger.allow_external_formats_in_precompilation=true
 ro.surface_flinger.display_update_imminent_timeout_ms=50
 ro.surface_flinger.enable_layer_caching=true
 ro.surface_flinger.has_HDR_display=true
@@ -151,6 +153,7 @@ ro.surface_flinger.ignore_hdr_camera_layers=true
 ro.surface_flinger.max_frame_buffer_acquired_buffers=3
 ro.surface_flinger.prime_shader_cache.ultrahdr=1
 ro.surface_flinger.protected_contents=true
+ro.surface_flinger.renderengine_graphite_vulkan=true
 ro.surface_flinger.set_display_power_timer_ms=1000
 ro.surface_flinger.set_idle_timer_ms?=80
 ro.surface_flinger.set_touch_timer_ms=200
@@ -208,7 +211,7 @@ framework_watchdog.fatal_count=3
 framework_watchdog.fatal_window.second=600
 
 # Wi-Fi
-ro.vendor.wifi.manufacturer=broadcom
+ro.wifi.manufacturer=broadcom
 
 # ZRAM
 vendor.zram.size?=50p
