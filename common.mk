@@ -370,7 +370,6 @@ PRODUCT_PACKAGES += \
     PixelConfigOverlayCommon \
     PixelConnectivityOverlay2024 \
     PixelDisplayServiceOverlayProductZumapro \
-    PixelNfcOverlayCommon \
     PixelTetheringOverlay2021 \
     PixelWifiOverlay2025_M26Zumapro \
     SafetyRegulatoryInfoOverlayProductZumapro \
