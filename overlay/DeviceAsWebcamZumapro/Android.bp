@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "PixelNfcOverlayCommon",
-    vendor: true,
+    name: "DeviceAsWebcamZumapro",
+    product_specific: true,
 }
