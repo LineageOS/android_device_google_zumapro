@@ -1,15 +1,16 @@
 dump_hal(hal_confirmationui)
-dump_hal(hal_telephony)
 dump_hal(hal_uwb)
 
 binder_call(dumpstate, aocxd)
 binder_call(dumpstate, battery_mitigation)
 binder_call(dumpstate, flood_control)
+binder_call(dumpstate, hal_googlebattery_ekf)
 binder_call(dumpstate, hal_wireless_charger)
 binder_call(dumpstate, hal_wlcservice)
 binder_call(dumpstate, twoshay)
 
 allow dumpstate hal_battery_mitigation_service:service_manager find;
+allow dumpstate hal_googlebattery_ekf_service:service_manager find;
 allow dumpstate modem_efs_file:dir getattr;
 allow dumpstate modem_userdata_file:dir getattr;
 allow dumpstate persist_file:dir getattr;

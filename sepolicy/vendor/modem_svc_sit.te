@@ -7,7 +7,6 @@ hal_server_domain(modem_svc_sit, hal_shared_modem_platform)
 binder_call(modem_svc_sit, rild)
 
 get_prop(modem_svc_sit, hwservicemanager_prop)
-get_prop(modem_svc_sit, vendor_logger_prop)
 get_prop(modem_svc_sit, vendor_rild_prop)
 
 hwbinder_use(modem_svc_sit)
@@ -16,6 +15,7 @@ init_daemon_domain(modem_svc_sit)
 
 perfetto_producer(modem_svc_sit)
 
+set_prop(modem_svc_sit, vendor_logger_prop)
 set_prop(modem_svc_sit, vendor_modem_prop)
 
 allow modem_svc_sit hal_exynos_rild_hwservice:hwservice_manager find;

@@ -31,6 +31,7 @@ persist.vendor.sys.silentlog u:object_r:vendor_slog_prop:s0
 persist.vendor.sys.ssr. u:object_r:vendor_ssrdump_prop:s0
 persist.vendor.tcpdump.capture.len u:object_r:vendor_tcpdump_log_prop:s0
 persist.vendor.tcpdump.log.alwayson u:object_r:vendor_tcpdump_log_prop:s0
+persist.vendor.touch.vrr_disabled u:object_r:vendor_twoshay_prop:s0 exact bool
 persist.vendor.usb. u:object_r:vendor_usb_config_prop:s0
 persist.vendor.verbose_logging_enabled u:object_r:vendor_logger_prop:s0
 ro.boot.ramdump u:object_r:vendor_ramdump_prop:s0
@@ -100,7 +101,6 @@ vendor.modem. u:object_r:vendor_modem_prop:s0
 vendor.nos.citadel.version u:object_r:vendor_nos_citadel_version:s0
 vendor.perf.allow_experiments u:object_r:vendor_perf_allow_experiments_prop:s0
 vendor.pixel.system.phenotype. u:object_r:vendor_pss_systemphenotype_prop:s0
-vendor.pixel.system.phenotype.Perf__pixelmd_config u:object_r:vendor_pixelmd_config_experiment_prop:s0
 vendor.pixellogger. u:object_r:vendor_logger_prop:s0
 vendor.pktrouter u:object_r:vendor_ims_prop:s0
 vendor.radio. u:object_r:vendor_rild_prop:s0

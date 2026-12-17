@@ -1,0 +1,4 @@
+pixel_bugreport(dump_mobile_data)
+
+allow dump_mobile_data radio_vendor_data_file:dir create_dir_perms;
+allow dump_mobile_data radio_vendor_data_file:file create_file_perms;

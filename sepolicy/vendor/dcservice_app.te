@@ -1,8 +1,11 @@
 binder_call(dcservice_app, aocxd)
 binder_call(dcservice_app, hal_audio_default)
 binder_call(dcservice_app, hal_bluetooth_btlinux)
+binder_call(dcservice_app, hal_bluetooth_default)
+binder_call(dcservice_app, hal_camera_default)
 binder_call(dcservice_app, hal_graphics_composer_default)
 binder_call(dcservice_app, twoshay)
+binder_call(hal_bluetooth_default, dcservice_app)
 
 allow dcservice_app aocx:service_manager find;
 allow dcservice_app edgetpu_device:chr_file { ioctl read write };
@@ -11,3 +14,4 @@ allow dcservice_app hal_bluetooth_coexistence_service:service_manager find;
 allow dcservice_app hal_pixel_display_service:service_manager find;
 allow dcservice_app proc_version:file r_file_perms;
 allow dcservice_app touch_context_service:service_manager find;
+allow dcservice_app vendor_intelligent_camera_hal_service:service_manager find;

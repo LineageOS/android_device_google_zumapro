@@ -13,6 +13,9 @@ binder_call(gia, stats_service_server)
 
 binder_use(gia)
 
+get_prop(gia, vendor_power_prop)
+get_prop(gia, vendor_twoshay_prop)
+
 init_daemon_domain(gia)
 
 allow gia fwk_stats_service:service_manager find;

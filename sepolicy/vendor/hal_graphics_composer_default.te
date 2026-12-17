@@ -38,3 +38,5 @@ allow hal_graphics_composer_default thermal_link_device:dir search;
 allow hal_graphics_composer_default vendor_hwc_log_file:dir rw_dir_perms;
 allow hal_graphics_composer_default vendor_hwc_log_file:file create_file_perms;
 allow hal_graphics_composer_default vendor_log_file:dir search;
+
+dontaudit hal_graphics_composer_default pixeldisplayservice_app:binder call;

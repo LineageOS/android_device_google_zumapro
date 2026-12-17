@@ -8,6 +8,7 @@
 /data/vendor/dump_touch u:object_r:vendor_touch_dump_file:s0
 /data/vendor/dump_touch/dump\.log u:object_r:vendor_touch_dump_file:s0
 /data/vendor/edgetpu(/.*)? u:object_r:edgetpu_vendor_service_data_file:s0
+/data/vendor/facedata(/.*)? u:object_r:face_vendor_data_file:s0
 /data/vendor/fingerprint(/.*)? u:object_r:fingerprint_vendor_data_file:s0
 /data/vendor/firmware/wifi(/.*)? u:object_r:updated_wifi_firmware_data_file:s0
 /data/vendor/gps(/.*)? u:object_r:vendor_gps_file:s0
@@ -80,6 +81,9 @@
 /dev/acd-com.google.usf.sc u:object_r:aoc_device:s0
 /dev/acd-com.google.usf.sc.non_wake_up u:object_r:aoc_device:s0
 /dev/acd-debug u:object_r:aoc_device:s0
+/dev/acd-gnss_passthrough_ctl u:object_r:aoc_device:s0
+/dev/acd-gnss_passthrough_data_rx u:object_r:aoc_device:s0
+/dev/acd-gnss_passthrough_data_tx u:object_r:aoc_device:s0
 /dev/acd-hotword_notification u:object_r:aoc_device:s0
 /dev/acd-hotword_pcm u:object_r:aoc_device:s0
 /dev/acd-logging u:object_r:aoc_device:s0
@@ -290,7 +294,9 @@
 /vendor/bin/dump/dump_gsa\.sh u:object_r:dump_gsa_exec:s0
 /vendor/bin/dump/dump_gsc\.sh u:object_r:dump_gsc_exec:s0
 /vendor/bin/dump/dump_gxp u:object_r:dump_gxp_exec:s0
+/vendor/bin/dump/dump_iris u:object_r:dump_iris_exec:s0
 /vendor/bin/dump/dump_memory u:object_r:dump_memory_exec:s0
+/vendor/bin/dump/dump_mobile_data u:object_r:dump_mobile_data_exec:s0
 /vendor/bin/dump/dump_modem u:object_r:dump_modem_exec:s0
 /vendor/bin/dump/dump_modemlog u:object_r:dump_modemlog_exec:s0
 /vendor/bin/dump/dump_pcie\.sh u:object_r:dump_pcie_exec:s0
@@ -351,6 +357,8 @@
 /vendor/bin/hw/block_queue_depth u:object_r:block_queue_depth_exec:s0
 /vendor/bin/hw/citadel_updater u:object_r:citadel_updater:s0
 /vendor/bin/hw/citadeld u:object_r:citadeld_exec:s0
+/vendor/bin/hw/com\.google\.android\.widevine\.oemcrypto-service\.default u:object_r:hal_oemcrypto_widevine_exec:s0
+/vendor/bin/hw/com\.google\.android\.widevine\.oemcrypto-service\.default-lazy u:object_r:hal_oemcrypto_widevine_exec:s0
 /vendor/bin/hw/com\.google\.edgetpu.dba-service u:object_r:edgetpu_dba_server_exec:s0
 /vendor/bin/hw/com\.google\.edgetpu.tachyon-service u:object_r:edgetpu_tachyon_server_exec:s0
 /vendor/bin/hw/disable_contaminant_detection\.sh u:object_r:disable-contaminant-detection-sh_exec:s0
@@ -366,6 +374,7 @@
 /vendor/bin/hw/usboffmode u:object_r:usboffmode_exec:s0
 /vendor/bin/hw/vendor\.google\.audiometricext@1\.0-service-vendor u:object_r:hal_audiometricext_default_exec:s0
 /vendor/bin/hw/vendor\.google\.edgetpu_vendor_service@1\.0-service u:object_r:edgetpu_vendor_server_exec:s0
+/vendor/bin/hw/vendor\.google\.google_battery.ekf.service u:object_r:hal_googlebattery_ekf_exec:s0
 /vendor/bin/hw/vendor\.google\.mte_launcher u:object_r:mte_launcher_exec:s0
 /vendor/bin/hw/vendor\.google\.plat_security-service u:object_r:hal_plat_security_exec:s0
 /vendor/bin/hw/vendor\.google\.wireless_charger-default u:object_r:hal_wireless_charger_exec:s0
